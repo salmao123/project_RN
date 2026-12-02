@@ -117,5 +117,3 @@ pip install tensorflow scikit-learn pandas numpy kagglehub jupyter
 jupyter notebook Cópia_de_classificacao_de_anomalia_em_ECG.ipynb
 
 ```
-
-> Você também pode abrir o arquivo diretamente no **VS Code** (com a extensão *Jupyter* instalada) ou importá-lo no **Google Colab** e executar todas as células em sequência.
